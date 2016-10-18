@@ -43,6 +43,6 @@ This is a dedicated directory for all your AJAX pages. It's obligatory to place 
 - `pages` is a directory for the pages source
 
 #### `sass`
-- `./` contains the main `oona.scss` file as well as all of its components
+- `./` contains the main `tapatoru.scss` file as well as all of its components
 - `components` holds styles for various components of the theme
 - `pages` contains page-specific styles
