@@ -10,4 +10,4 @@ In order for Google maps to work, you're gonna need to create an [API key](https
 <script src="https://maps.googleapis.com/maps/api/js?key=abcdegfhjjiojoij123123123" async="" defer=""></script>
 ```
 
-The map location should be inserted in `./assets/js/config', under `config.map` object.
+The map location should be inserted in `./assets/js/config`, under `config.map` object.
