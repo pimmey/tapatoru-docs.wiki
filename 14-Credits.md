@@ -1,6 +1,11 @@
 # Credits
 ## Images
 - https://www.flickr.com/photos/rawartists
+- https://www.flickr.com/photos/phomona/
+- https://www.flickr.com/photos/laurentjeanphilippe/
+- https://www.flickr.com/photos/hillaryraindeer/
+- https://www.flickr.com/photos/w_one/
+
 - http://pexels.com
 - http://graphicburger.com/
 
@@ -16,6 +21,7 @@
 - https://github.com/PHPMailer/PHPMailer
 - https://jquery.com/
 - https://lodash.com/
+- http://textillate.js.org 
 
 ## Dev dependecies
 - http://gulpjs.com/
