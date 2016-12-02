@@ -13,8 +13,7 @@
 - http://linea.io
 
 ## Font
-- https://fonts.google.com/specimen/Roboto
-- https://fonts.google.com/specimen/Miriam+Libre
+- https://fonts.google.com/specimen/Work+Sans
 
 ## Technologies
 - http://materializecss.com/
